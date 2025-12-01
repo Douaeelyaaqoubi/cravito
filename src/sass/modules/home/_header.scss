@@ -1,0 +1,88 @@
+header {
+    .nav{
+        position: fixed;
+        width: 100vw;
+    }
+    background-image: url(../../../../public/images/profile/profile-bg-5.webp);
+    background-repeat: no-repeat;
+    height: 100vh;
+    .padding{
+        padding: 1% 9%;
+    }
+    .fix{
+        position: flex;
+    }
+    .bg{
+        background-color: $black_khfif;
+    }
+    .btnn{
+        color: $orang;
+        border-radius: 50px;
+        background-color: $orang;
+        padding: 0.5vw 1.5vw;
+        color: white;
+        border: none;
+    }
+    .btnn:hover{
+        background-color: #762c2d;
+    }
+    .font{
+        font-size: 2vw;
+    }
+    .space {
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+    }
+    .title{
+        font-size: 3vw;
+    }
+    .txt-padding{
+        background-color: $black_khfif;
+        height: max-content;
+        padding: 15% 35% 30% 35%;
+    }
+    .txt-padding {
+        p{
+            color: rgb(255, 255, 255);
+            font-size: x-large;
+        }
+    }
+        .a {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 3% 100px;
+        }
+
+        .a i {
+        border-radius: 50px;
+        border: none;
+        background-color: $black_khfif;
+        color: white;
+        padding: 25px; 
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        top: 0;
+        transition: top 0.3s ease, background-color 0.3s ease;
+        }
+
+        .a i:hover {
+        background-color: $orang; 
+        top: -5px;
+        }
+        .p{
+            padding: 19px 22px;
+        }
+        p{
+            span{
+                color: $orang;
+            }
+        }
+        .title{
+            color: white;
+        }
+
+}
